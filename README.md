@@ -1,2 +1,7 @@
 # taxgpt
-A unified AI-powered platform that simplifies income tax queries, document analysis, and regime comparison for individuals
+
+taxgpt-app/
+│
+├── app.py              # Your main Streamlit file
+├── requirements.txt
+└── README.md           # Optional (good for hackathon/GitHub)
